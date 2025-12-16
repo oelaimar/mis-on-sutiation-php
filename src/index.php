@@ -1,4 +1,3 @@
-<? echo "sfaas"?>
 <form action="./login.php" method="POST">
   <div>
     <h1>Register</h1>
